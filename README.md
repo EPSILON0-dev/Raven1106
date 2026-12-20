@@ -2,6 +2,11 @@
 
 Raspberry Pi-like single board computer based on the Rockchip RV1106G3.
 
+## License
+
+Project files are licensed under the MIT License; see [LICENSE](LICENSE).
+Third-party components retain their respective licenses.
+
 | ![Assembled Board Photo](docs/pcb-images/photo.jpg) | ![Board Render](docs/pcb-images/render.jpg) |
 | - | - |
 | | |
