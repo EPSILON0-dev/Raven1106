@@ -2,11 +2,6 @@
 
 Raspberry Pi-like single board computer based on the Rockchip RV1106G3.
 
-## License
-
-Project files are licensed under the MIT License; see [LICENSE](LICENSE).
-Third-party components retain their respective licenses.
-
 | ![Assembled Board Photo](docs/pcb-images/photo.jpg) | ![Board Render](docs/pcb-images/render.jpg) |
 | - | - |
 | | |
@@ -233,6 +228,12 @@ sudo systemctl start start-network
 sudo systemctl status start-network
 less /tmp/wifi.log
 ```
+
+## License
+
+Project files are licensed under the MIT License; see [LICENSE](LICENSE).
+Third-party components retain their respective licenses.
+
 
 > Note: the ESP32 must already carry the ESP-Hosted firmware (flash the
 > bootloader/ESP before soldering it, see the PCB section above).
