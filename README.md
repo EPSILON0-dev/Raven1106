@@ -231,3 +231,8 @@ less /tmp/wifi.log
 
 > Note: the ESP32 must already carry the ESP-Hosted firmware (flash the
 > bootloader/ESP before soldering it, see the PCB section above).
+
+## License
+
+Project files are licensed under the MIT License; see [LICENSE](LICENSE).
+Third-party components retain their respective licenses.
