@@ -3,6 +3,7 @@ default: all
 CONFIG_DIR          := $(shell pwd)/configs
 IMAGE_DIR           := $(shell pwd)/images
 CROSSTOOL_DIR       := $(shell pwd)/crosstool-ng
+CROSSTOOL_BIN       := $(shell pwd)/crosstool-ng/ct-ng
 TOOLCHAIN_DIR       := $(shell pwd)/toolchain
 TOOLCHAIN_PREFIX    := $(TOOLCHAIN_DIR)/bin/arm-unknown-linux-uclibcgnueabihf-
 KERNEL_DIR          := $(shell pwd)/kernel
@@ -17,7 +18,7 @@ all: toolchain debian-image
 # Toolchain (used for Kernel and Uboot)
 ######################################################################
 
-crosstool:
+$(CROSSTOOL_BIN):
 	cd $(CROSSTOOL_DIR) && ./bootstrap
 	cd $(CROSSTOOL_DIR) && ./configure --enable-local
 	cp $(CONFIG_DIR)/crosstool-config $(CROSSTOOL_DIR)/.config
@@ -34,7 +35,7 @@ toolchain-config: crosstool
 toolchain-clean: crosstool
 	make -C $(CROSSTOOL_DIR) clean
 
-.PHONY: crosstool toolchain toolchain-config toolchain-clean
+.PHONY: toolchain toolchain-config toolchain-clean
 
 ######################################################################
 # Uboot
